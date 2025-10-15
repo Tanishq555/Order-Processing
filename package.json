@@ -1,0 +1,52 @@
+{
+  "name": "order_processing",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Tanishq",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon --exec npx tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node build/server.js",
+    "db:generate": "npx drizzle-kit generate --config=drizzle.config.json",
+    "db:migrate": "npx drizzle-kit migrate --config=drizzle.config.json",
+    "db:push": "npx drizzle-kit push --config=drizzle.config.json",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "docker:dev": "docker-compose up --build",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.7.2",
+    "amqplib": "^0.10.9",
+    "bcryptjs": "^3.0.2",
+    "drizzle-kit": "^0.31.5",
+    "drizzle-orm": "^0.44.6",
+    "express": "^5.1.0",
+    "joi": "^18.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "winston": "^3.18.3"
+  },
+  "devDependencies": {
+    "@types/amqplib": "^0.10.7",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.19",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/morgan": "^1.9.10",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "helmet": "^8.1.0",
+    "husky": "^9.1.7",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.10"
+  }
+}

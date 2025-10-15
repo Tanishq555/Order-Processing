@@ -1,0 +1,10 @@
+{
+	"dialect": "postgresql",
+	"out": "./db/migrations",
+	"schema": "./src/db/schema.ts",
+	"breakpoints": false,
+	"dbCredentials": {
+		"url": "postgresql://postgres:postgres123@localhost:5432/order_processing"
+	}
+}
+

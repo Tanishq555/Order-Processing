@@ -1,0 +1,15 @@
+/node_modules
+/dist
+/build
+/coverage
+/logs
+/tmp
+/public
+/uploads
+/docs
+/config
+/env
+/package-lock.json
+/db/migrations
+docker
+.env
